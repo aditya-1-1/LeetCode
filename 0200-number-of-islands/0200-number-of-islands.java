@@ -7,13 +7,26 @@ class Solution {
         for(int i = 0;i<n;i++){
             for(int j = 0;j<m;j++){
                if(grid[i][j]== '1' && !vis[i][j]){
-                bfs(i,j,vis,grid);
+                dfs(i,j,vis,grid);
                 c++;
                } 
             }
 
         }
         return c;
+    }
+        private void dfs(int i, int j, boolean [][] vis, char [][] grid){
+        vis[i][j] = true;
+        int n = grid.length;
+        int m = grid[0].length;
+        if( i-1 >= 0 && !vis[i-1][j] && grid[i-1][j] == '1')
+            dfs(i-1,j,vis,grid);
+        if( i+1 < n && !vis[i+1][j] && grid[i+1][j] == '1')
+            dfs(i+1,j,vis,grid);
+        if( j-1 >= 0 && !vis[i][j-1] && grid[i][j-1] == '1')
+        dfs(i,j-1,vis,grid);
+        if( j+1 < m && !vis[i][j+1] && grid[i][j+1] == '1')
+        dfs(i,j+1,vis,grid);
     }
     private void bfs(int i, int j, boolean [][] vis, char [][] grid){
         Queue<int []> q = new LinkedList<>();
