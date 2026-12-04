@@ -13,6 +13,7 @@ class Solution {
             }
         }
         List<Integer> ans = new ArrayList<>();
+        boolean [] inans = new boolean[n];
         Queue<Integer> q = new ArrayDeque<>();
         for(int i = 0;i<n;i++){
             if(out[i] == 0) q.add(i);
@@ -23,9 +24,11 @@ class Solution {
                 out[i]--;
                 if(out[i]==0) q.add(i);
             }
-            ans.add(node);
+            inans[node] = true;
         }
-        Collections.sort(ans);
+        for(int i = 0;i<n;i++){
+            if(inans[i] == true) ans.add(i);
+        }
         return ans;
     }
 }
