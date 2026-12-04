@@ -10,7 +10,7 @@ class Solution {
             adj.get(i[1]).add(i[0]);
         }
 
-        Queue<Integer> q = new LinkedList<>();
+        Queue<Integer> q = new ArrayDeque<>();
         int [] ans = new int [n];
         Arrays.fill(ans,-1);
         for(int i = 0;i<n;i++){
