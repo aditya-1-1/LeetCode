@@ -26,9 +26,9 @@ class Solution {
             }
             ans[c++]= node;
         }
-        for(int i = 0;i<n;i++){
-            if(ans[i] == -1) return new int[] {};
-        }
+        
+            if(c != n) return new int[] {};
+        
         return ans;
     }
 }
