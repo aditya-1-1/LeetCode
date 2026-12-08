@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aditya-1-1/LeetCode/tree/master/0200-number-of-islands) |
 | [0746-min-cost-climbing-stairs](https://github.com/aditya-1-1/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/aditya-1-1/LeetCode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
+| [2256-minimum-average-difference](https://github.com/aditya-1-1/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -183,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/aditya-1-1/LeetCode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/aditya-1-1/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/aditya-1-1/LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
