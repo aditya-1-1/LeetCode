@@ -4,9 +4,13 @@ class Solution {
         int []dp = new int[n+1];
         dp[0] = 0;
         dp[1] = nums[0];
-        for(int i = 2;i<=n;i++){
-            dp[i] = Math.max((dp[i-2]+nums[i-1]), dp[i-1]);
+        int i = 0;
+        int j = nums[0];
+        for(int m = 2;m<=n;m++){
+            int k = Math.max((i+nums[m-1]), j);
+            i = j;
+            j = k;
         }
-        return dp[n];
+        return j;
     }
 }
