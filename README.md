@@ -213,4 +213,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/aditya-1-1/LeetCode/tree/master/0062-unique-paths) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aditya-1-1/LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aditya-1-1/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
