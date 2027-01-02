@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/aditya-1-1/LeetCode/tree/master/0221-maximal-square) |
 | [0746-min-cost-climbing-stairs](https://github.com/aditya-1-1/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/aditya-1-1/LeetCode/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/aditya-1-1/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/aditya-1-1/LeetCode/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [2256-minimum-average-difference](https://github.com/aditya-1-1/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Divide and Conquer
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/aditya-1-1/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/aditya-1-1/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/aditya-1-1/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/aditya-1-1/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Tree
 |  |
 | ------- |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/aditya-1-1/LeetCode/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/aditya-1-1/LeetCode/tree/master/0221-maximal-square) |
 | [0931-minimum-falling-path-sum](https://github.com/aditya-1-1/LeetCode/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/aditya-1-1/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Graph Coloring
 |  |
 | ------- |
