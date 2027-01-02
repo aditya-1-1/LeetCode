@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/aditya-1-1/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/aditya-1-1/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aditya-1-1/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aditya-1-1/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Longest Common Subsequence
 |  |
@@ -221,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aditya-1-1/LeetCode/tree/master/0278-first-bad-version) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/aditya-1-1/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
